@@ -1,0 +1,139 @@
+/* Importando fonte moderna */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+/* Estilos globais */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f4f7fb; /* tom claro e suave */
+  color: #333;
+}
+
+/* Barra de navegação fixa no topo */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #1e1e2f; /* cor escura elegante */
+  padding: 15px 0;
+  text-align: center;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Links do menu */
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  margin: 0 20px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Efeito hover */
+nav a:hover {
+  color: #ff9800; /* destaque laranja */
+}
+
+/* Conteúdo principal */
+main {
+  padding: 120px 20px 40px; /* espaço extra no topo por causa do menu fixo */
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+/* Títulos */
+h1 {
+  font-size: 2.2rem;
+  color: #1e1e2f;
+  margin-bottom: 20px;
+}
+
+/* Texto */
+p, li {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Cartões de projetos */
+.projeto {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+/* Efeito ao passar o mouse no card */
+.projeto:hover {
+  transform: translateY(-5px);
+}
+
+/* Formulário de contato */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 450px;
+  margin: auto;
+}
+
+/* Campos do formulário */
+form input, form textarea, form button {
+  margin: 10px 0;
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Botão do formulário */
+form button {
+  background: #1e1e2f;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+/* Efeito no botão */
+form button:hover {
+  background: #ff9800;
+}
+
+/* Responsividade para celular */
+@media (max-width: 600px) {
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  main {
+    padding: 100px 15px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  p, li {
+    font-size: 1rem;
+  }
+}
+
+/* Listas dentro de seções*/
+ ul{
+    list-style:  disc; /* Marcador de bolinha*/
+    padding-left: 20%; /* Alinhamento dos marcadores*/
+    margin: 20px 0;    /*Espaço acima e abaixo da lista*/
+ }
+
+ ul li{
+    margin-bottom: 10px; /* Espaço igual entre itens*/
+    line-height: 1.6;    /* Altura da linha para espaçamento vertical*/
+ }
